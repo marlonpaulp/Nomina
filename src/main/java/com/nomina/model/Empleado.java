@@ -1,6 +1,6 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+/**
+ * Clase abstracta que representa un empleado dentro del sistema de nómina.
+ * Define la estructura base para el cálculo de salarios, deducciones y salario neto.
  */
 package com.nomina.model;
 public abstract class Empleado {
