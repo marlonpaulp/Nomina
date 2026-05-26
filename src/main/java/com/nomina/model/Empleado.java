@@ -21,10 +21,10 @@ public abstract class Empleado {
     }
 
     public double calcularSalarioNeto() {
-        double bruto = calcularSalario();
-        double deducciones = calcularDeducciones(bruto);
-        double neto = bruto - deducciones;
+       double salarioBruto = calcularSalario();
+    double totalDeducciones = calcularDeducciones(salarioBruto);
+    double salarioNeto = salarioBruto - totalDeducciones;
 
-        return Math.max(neto, 0); // Validación
+    return Math.max(salarioNeto, 0);
     }
 }
