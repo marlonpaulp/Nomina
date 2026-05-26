@@ -30,7 +30,8 @@ public class Main {
         NominaService servicio = new NominaService();
 
         servicio.mostrarNomina(empleados);
-
+        
+        System.out.println("=== SISTEMA DE NOMINA ===");
         System.out.println("TOTAL NÓMINA: " + servicio.calcularTotalNomina(empleados));
     }
 }
